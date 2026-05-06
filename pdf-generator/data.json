@@ -1,0 +1,867 @@
+{
+    "generated_at": "2026-03-02T06:01:34.814076Z",
+    "branding": {
+        "template_name": "BESS Handover Certificate",
+        "template_version": "2026-03-02",
+        "checklist_logo": "assets/voltcore_logo_black.png"
+    },
+    "bess": {
+        "bess_unit_id": 1,
+        "serial_number": "BESS-100 RS",
+        "model_number": "VC-125-261-OS",
+        "model_capacity_kwh": 261,
+        "current_stage": "PORT_ARRIVED",
+        "manufactured_date": null,
+        "country": "India",
+        "city": "Delhi",
+        "warehouse": null,
+        "site_address": null,
+        "site_latitude": null,
+        "site_longitude": null,
+        "customer_user_id": null
+    },
+    "signatures": [
+        {
+            "role": "SITE_ENGINEER",
+            "item_text": "QA team sign-off obtained",
+            "signed_by_user_id": 1,
+            "signed_by_name": "System Admin",
+            "signed_at": "2026-02-26T10:40:19.415245Z",
+            "photo_url": "https://example.com/photo.jpg"
+        },
+        {
+            "role": "CUSTOMER",
+            "item_text": "Customer acceptance signature collected",
+            "signed_by_user_id": 1,
+            "signed_by_name": "System Admin",
+            "signed_at": "2026-02-26T07:19:59.854951Z",
+            "photo_url": "/media/checklist_photos/checklist_46_1772090397371_fe42a24aa8af4fc282aac8a668b6d92b.jpg"
+        }
+    ],
+    "stages": [
+        {
+            "stage": "SITE_ARRIVED",
+            "total_items": 3,
+            "completed_items": 3,
+            "items": [
+                {
+                    "checklist_template_id": 1,
+                    "item_text": "Inspect unit for physical damage",
+                    "description": "Visual inspection on all cabinet sides and doors before unloading.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": true,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:11:25.850282Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_1_1772025057497_d1a0d4222d644f2a91957af7c56f0d79.jpg",
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 2,
+                    "item_text": "Verify serial number matches delivery note",
+                    "description": "Match factory serial/QR with delivery and dispatch documents.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:11:45.260633Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_2_1772025102719_c7d17bfdd63f45ae8a779a5dd7080f8d.jpg",
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 3,
+                    "item_text": "Confirm correct unit delivered to correct site",
+                    "description": "Cross-check project/site code and customer order details.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:11:55.160791Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_3_1772025112086_9a11953cf7864b6496c8b4aa85235894.jpg",
+                    "order_index": 2
+                }
+            ]
+        },
+        {
+            "stage": "CIVIL_INSTALLATION",
+            "total_items": 7,
+            "completed_items": 7,
+            "items": [
+                {
+                    "checklist_template_id": 4,
+                    "item_text": "Foundation >=800x800mm concrete pad confirmed",
+                    "description": "Verify pad dimensions and compressive quality before placement.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:12:35.383597Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_4_1772025152569_a97898244de0423fb5fc2c20d371a715.jpg",
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 5,
+                    "item_text": "Ground level within +/-5mm tolerance (spirit level)",
+                    "description": "Check level in both axes using spirit level.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:12:46.023727Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_5_1772025162483_e62f97b27a0e4bff8e448ad5919785e4.jpg",
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 6,
+                    "item_text": "BESS cabinet placed per layout drawing",
+                    "description": "Position cabinet based on approved installation layout.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:12:57.544391Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_6_1772025174020_366f2bfc047a4508b7fc80111b96cc0b.jpg",
+                    "order_index": 2
+                },
+                {
+                    "checklist_template_id": 7,
+                    "item_text": "Cabinet secured with M24 anchor bolts to specified torque",
+                    "description": "Confirm anchor quantity and torque values as per installation manual.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:13:12.484487Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_7_1772025187012_55ea118018b44dfcb393a80af46fa26b.jpg",
+                    "order_index": 3
+                },
+                {
+                    "checklist_template_id": 8,
+                    "item_text": "Minimum 1000mm clearance on all 4 sides confirmed",
+                    "description": "Keep service and airflow clearance on all sides.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:13:27.124408Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_8_1772025197935_bcbf75e285cb4cb281fd8dce9eec0ccc.jpg",
+                    "order_index": 4
+                },
+                {
+                    "checklist_template_id": 9,
+                    "item_text": "Anti-vibration pads installed under cabinet",
+                    "description": "Ensure anti-vibration support is installed as required.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:13:40.904772Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_9_1772025216919_8f490beda7bc4fbc880653723ba9a221.jpg",
+                    "order_index": 5
+                },
+                {
+                    "checklist_template_id": 10,
+                    "item_text": "Post-placement photo captured",
+                    "description": "Capture cabinet placement proof photo after alignment and anchoring.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": true,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:13:52.723356Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_10_1772025229587_921e32a65d4247d68d312d2166682845.jpg",
+                    "order_index": 6
+                }
+            ]
+        },
+        {
+            "stage": "DC_INSTALLATION",
+            "total_items": 7,
+            "completed_items": 7,
+            "items": [
+                {
+                    "checklist_template_id": 11,
+                    "item_text": "All DC breakers confirmed OFF before wiring",
+                    "description": "Verify zero-energy condition before touching DC wiring.",
+                    "safety_warning": "Electrocution risk",
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:14:37.343856Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_11_1772025275649_265c7dcda5854b368de3ab3b5532205a.jpg",
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 12,
+                    "item_text": "Battery cluster cables connected per wiring diagram",
+                    "description": "Follow polarity and routing exactly as the wiring diagram.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-25T13:15:10.303906Z",
+                    "notes": "Yes",
+                    "photo_url": "/media/checklist_photos/checklist_12_1772025307058_2d7c424f90b64b0ea3c77654eec36871.jpg",
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 13,
+                    "item_text": "Busbar bolts torqued to spec - blue pen mark by installer",
+                    "description": "Installer torque-check and mark each busbar bolt.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:14:24.687763Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 2
+                },
+                {
+                    "checklist_template_id": 14,
+                    "item_text": "Inspector re-torque verified - red pen mark applied",
+                    "description": "Independent QC re-check torque and mark verification.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:14:41.057537Z",
+                    "notes": "Yes",
+                    "photo_url": null,
+                    "order_index": 3
+                },
+                {
+                    "checklist_template_id": 15,
+                    "item_text": "No loose DC connections found",
+                    "description": "Final hand-check and visual check before energization.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:14:50.125267Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 4
+                },
+                {
+                    "checklist_template_id": 16,
+                    "item_text": "Anti-static gloves worn throughout",
+                    "description": "Use ESD-safe handling while working on sensitive boards.",
+                    "safety_warning": "ESD damage risk",
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:15:02.638042Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 5
+                },
+                {
+                    "checklist_template_id": 17,
+                    "item_text": "BMU boards not touched bare-handed",
+                    "description": "Avoid direct contact with BMU circuitry and connectors.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:15:08.601151Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 6
+                }
+            ]
+        },
+        {
+            "stage": "AC_INSTALLATION",
+            "total_items": 8,
+            "completed_items": 8,
+            "items": [
+                {
+                    "checklist_template_id": 18,
+                    "item_text": "MCCB1 (AC circuit breaker) confirmed OFF",
+                    "description": "Lock-out/check breaker state before AC wiring.",
+                    "safety_warning": "Electrocution risk",
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:15:57.217878Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 19,
+                    "item_text": "AC grid cables connected to combiner cabinet",
+                    "description": "Verify terminal mapping and cable size.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:16:02.528165Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 20,
+                    "item_text": "Phase sequence verified A-B-C: 400V between phases",
+                    "description": "Confirm sequence and line voltage with calibrated meter.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:16:08.003325Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 2
+                },
+                {
+                    "checklist_template_id": 21,
+                    "item_text": "Phase-to-neutral verified: 230V",
+                    "description": "Check phase-neutral voltage in permissible tolerance.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:16:13.872895Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 3
+                },
+                {
+                    "checklist_template_id": 22,
+                    "item_text": "PE grounding wire connected and secure",
+                    "description": "Confirm earth continuity and terminal tightness.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:16:19.380513Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 4
+                },
+                {
+                    "checklist_template_id": 23,
+                    "item_text": "All cable entries sealed with sealing compound",
+                    "description": "Seal entries for ingress protection and safety compliance.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:16:24.779353Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 5
+                },
+                {
+                    "checklist_template_id": 24,
+                    "item_text": "No cables routed through air inlet or outlet",
+                    "description": "Ensure airflow path remains unobstructed.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:16:30.624443Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 6
+                },
+                {
+                    "checklist_template_id": 25,
+                    "item_text": "Cables of different types separated >=30mm",
+                    "description": "Maintain routing separation and reduce interference.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:16:35.771637Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 7
+                }
+            ]
+        },
+        {
+            "stage": "PRE_COMMISSION",
+            "total_items": 7,
+            "completed_items": 7,
+            "items": [
+                {
+                    "checklist_template_id": 26,
+                    "item_text": "All wiring connections verified correct",
+                    "description": "Pre-energization cross-check for all power and control wiring.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:17:00.235354Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 27,
+                    "item_text": "BMS<->EMS communication cables connected",
+                    "description": "Verify communication cable termination and link health.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:17:04.459186Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 28,
+                    "item_text": "No loose connections throughout the entire unit",
+                    "description": "Final full-unit mechanical connection check.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:17:09.665315Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 2
+                },
+                {
+                    "checklist_template_id": 29,
+                    "item_text": "AC surge protector indicator is GREEN",
+                    "description": "Confirm surge protector serviceable status.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:17:14.976675Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 3
+                },
+                {
+                    "checklist_template_id": 30,
+                    "item_text": "UPS functional and output confirmed",
+                    "description": "Check UPS operation and output presence.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:17:18.881966Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 4
+                },
+                {
+                    "checklist_template_id": 31,
+                    "item_text": "CO2 fire extinguisher present on site",
+                    "description": "Verify fire safety readiness near equipment.",
+                    "safety_warning": "Fire risk",
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:17:26.663506Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 5
+                },
+                {
+                    "checklist_template_id": 32,
+                    "item_text": "\"Do Not Close\" warning signs on all switches",
+                    "description": "Temporary lockout warning during commissioning.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:17:34.405255Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 6
+                }
+            ]
+        },
+        {
+            "stage": "COLD_COMMISSION",
+            "total_items": 7,
+            "completed_items": 7,
+            "items": [
+                {
+                    "checklist_template_id": 33,
+                    "item_text": "MCCB2 (auxiliary power) turned ON",
+                    "description": "Enable auxiliary supply for startup checks.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:18:02.571978Z",
+                    "notes": "Yes",
+                    "photo_url": null,
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 34,
+                    "item_text": "AC output button pressed - indicator GREEN",
+                    "description": "Confirm AC output enable indication.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:18:07.923630Z",
+                    "notes": "Yes",
+                    "photo_url": null,
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 35,
+                    "item_text": "UPS started successfully",
+                    "description": "Record successful UPS startup.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:18:13.004942Z",
+                    "notes": "Yes",
+                    "photo_url": null,
+                    "order_index": 2
+                },
+                {
+                    "checklist_template_id": 36,
+                    "item_text": "BMS contactor status: CLOSED after 30 seconds",
+                    "description": "Verify timed contactor close sequence.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:18:18.271120Z",
+                    "notes": "Yes",
+                    "photo_url": null,
+                    "order_index": 3
+                },
+                {
+                    "checklist_template_id": 37,
+                    "item_text": "PCS indicator illuminated",
+                    "description": "Confirm PCS front indicator state.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:18:24.263528Z",
+                    "notes": "Yes",
+                    "photo_url": null,
+                    "order_index": 4
+                },
+                {
+                    "checklist_template_id": 38,
+                    "item_text": "EMS web interface accessible",
+                    "description": "Validate monitoring UI reachability.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:18:29.467571Z",
+                    "notes": "Te",
+                    "photo_url": null,
+                    "order_index": 5
+                },
+                {
+                    "checklist_template_id": 39,
+                    "item_text": "Zero alarms present at startup",
+                    "description": "Verify no active alarms before hot commissioning.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:18:34.908535Z",
+                    "notes": "Yws",
+                    "photo_url": null,
+                    "order_index": 6
+                }
+            ]
+        },
+        {
+            "stage": "HOT_COMMISSION",
+            "total_items": 5,
+            "completed_items": 5,
+            "items": [
+                {
+                    "checklist_template_id": 40,
+                    "item_text": "Charging test: SOC increasing confirmed",
+                    "description": "Record evidence that SOC increases during charge cycle.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": true,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:19:00.654948Z",
+                    "notes": "1",
+                    "photo_url": "/media/checklist_photos/checklist_40_1772090338521_a8eb6ca6861e47e08282b5aad1e41aad.jpg",
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 41,
+                    "item_text": "Discharging test: load response verified",
+                    "description": "Validate stable output under discharge/load conditions.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:19:05.007046Z",
+                    "notes": "Q",
+                    "photo_url": null,
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 42,
+                    "item_text": "Grid synchronization: voltage and frequency within tolerance",
+                    "description": "Confirm sync values within configured range.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:19:11.480172Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 2
+                },
+                {
+                    "checklist_template_id": 43,
+                    "item_text": "No alarms in EMS dashboard",
+                    "description": "Check alarms and events for healthy operation.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:19:15.958663Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 3
+                },
+                {
+                    "checklist_template_id": 44,
+                    "item_text": "Performance test completed and result logged",
+                    "description": "Enter measured KPIs and final test outcome.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:19:22.676705Z",
+                    "notes": "1",
+                    "photo_url": null,
+                    "order_index": 4
+                }
+            ]
+        },
+        {
+            "stage": "FINAL_ACCEPTANCE",
+            "total_items": 5,
+            "completed_items": 5,
+            "items": [
+                {
+                    "checklist_template_id": 45,
+                    "item_text": "QA team sign-off obtained",
+                    "description": "QA approval recorded for final handover.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T10:40:19.415245Z",
+                    "notes": "Done from Postman",
+                    "photo_url": "https://example.com/photo.jpg",
+                    "order_index": 0
+                },
+                {
+                    "checklist_template_id": 46,
+                    "item_text": "Customer acceptance signature collected",
+                    "description": "Capture signed acceptance proof.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": true,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:19:59.854951Z",
+                    "notes": "1",
+                    "photo_url": "/media/checklist_photos/checklist_46_1772090397371_fe42a24aa8af4fc282aac8a668b6d92b.jpg",
+                    "order_index": 1
+                },
+                {
+                    "checklist_template_id": 47,
+                    "item_text": "Warranty start date recorded in system",
+                    "description": "Set warranty baseline date in backend records.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:20:06.315596Z",
+                    "notes": "Yw",
+                    "photo_url": null,
+                    "order_index": 2
+                },
+                {
+                    "checklist_template_id": 48,
+                    "item_text": "All checklist documentation uploaded",
+                    "description": "Ensure all stage documents are attached.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": false,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:20:11.792577Z",
+                    "notes": "Yes",
+                    "photo_url": null,
+                    "order_index": 3
+                },
+                {
+                    "checklist_template_id": 49,
+                    "item_text": "Full photo set of installation captured",
+                    "description": "Store final site photo package.",
+                    "safety_warning": null,
+                    "is_mandatory": true,
+                    "requires_photo": true,
+                    "is_checked": true,
+                    "checked_by_user_id": 1,
+                    "checked_at": "2026-02-26T07:20:22.947470Z",
+                    "notes": "Uee",
+                    "photo_url": "/media/checklist_photos/checklist_49_1772090420093_ccc2c25c83374baf9594f635326f46e5.jpg",
+                    "order_index": 4
+                }
+            ]
+        }
+    ],
+    "qr_payload": {
+        "document_type": "BESS_FINAL_HANDOVER",
+        "version": "1.0",
+        "generated_at": "2026-03-02T06:01:34.814076+00:00",
+        "bess": {
+            "bess_unit_id": 1,
+            "serial_number": "BESS-100 RS",
+            "model_number": "VC-125-261-OS",
+            "model_capacity_kwh": "261.0",
+            "current_stage": "PORT_ARRIVED",
+            "manufactured_date": "-",
+            "country": "India",
+            "city": "Delhi",
+            "warehouse": "-",
+            "site_address": "-",
+            "site_latitude": "-",
+            "site_longitude": "-",
+            "customer_user_id": "-"
+        },
+        "signatures": {
+            "site_engineer": {
+                "name": "System Admin",
+                "signed_by_user_id": 1,
+                "signed_at": "2026-02-26T10:40:19.415245+00:00"
+            },
+            "customer": {
+                "name": "System Admin",
+                "signed_by_user_id": 1,
+                "signed_at": "2026-02-26T07:19:59.854951+00:00"
+            }
+        },
+        "stage_summary": [
+            {
+                "stage": "SITE_ARRIVED",
+                "total_items": 3,
+                "completed_items": 3,
+                "pending_items": 0
+            },
+            {
+                "stage": "CIVIL_INSTALLATION",
+                "total_items": 7,
+                "completed_items": 7,
+                "pending_items": 0
+            },
+            {
+                "stage": "DC_INSTALLATION",
+                "total_items": 7,
+                "completed_items": 7,
+                "pending_items": 0
+            },
+            {
+                "stage": "AC_INSTALLATION",
+                "total_items": 8,
+                "completed_items": 8,
+                "pending_items": 0
+            },
+            {
+                "stage": "PRE_COMMISSION",
+                "total_items": 7,
+                "completed_items": 7,
+                "pending_items": 0
+            },
+            {
+                "stage": "COLD_COMMISSION",
+                "total_items": 7,
+                "completed_items": 7,
+                "pending_items": 0
+            },
+            {
+                "stage": "HOT_COMMISSION",
+                "total_items": 5,
+                "completed_items": 5,
+                "pending_items": 0
+            },
+            {
+                "stage": "FINAL_ACCEPTANCE",
+                "total_items": 5,
+                "completed_items": 5,
+                "pending_items": 0
+            }
+        ]
+    }
+}

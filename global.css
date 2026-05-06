@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --bg-main: #f8fafc; /* slate-50 */
+    --bg-surface: #ffffff;
+    --bg-card: #ffffff;
+    --border-main: #e2e8f0; /* slate-200 */
+    --text-primary: #0f172a; /* slate-900 */
+    --text-secondary: #64748b; /* slate-500 */
+    --accent-indigo: #4f46e5; /* indigo-600 */
+}
+
+@layer base {
+    input, textarea, select, button {
+        outline: none !important;
+        box-shadow: none !important;
+        border-color: transparent !important;
+    }
+    input:focus, textarea:focus, select:focus, button:focus {
+        outline: none !important;
+        box-shadow: none !important;
+        border-color: transparent !important;
+    }
+}
+
+@layer utilities {
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    /* Compact Card Surface - Extreme Minimization */
+    .ledger-card {
+        @apply bg-white rounded-xl shadow-sm transition-all duration-200;
+        border: 0.5px solid #e2e8f0;
+    }
+    .ledger-card-hover {
+        @apply hover:shadow-md hover:border-slate-300/50;
+    }
+
+    /* Minimalist Badges - Compact pill style */
+    .badge-ledger {
+        @apply px-2 py-0.5 rounded-full border text-[9px] font-bold uppercase tracking-wider flex items-center gap-1.5;
+        border-width: 0.5px;
+    }
+}
